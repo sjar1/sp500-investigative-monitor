@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T10:56:27.938776+00:00",
+  "updated_at": "2026-12-03T15:05:46.258362+00:00",
   "report_type": "SEC investigative screening v3",
   "status": "screening_only",
   "companies_scanned": 503,
@@ -106,6 +106,37 @@
       ]
     },
     {
+      "ticker": "AES",
+      "company": "AES Corporation",
+      "cik": 874761,
+      "risk_level": "Elevated review priority",
+      "risk_score": 46,
+      "summary": "Review disclosed exchange listing compliance notice; director or executive change. This is not evidence of wrongdoing.",
+      "event_30d": null,
+      "drop_30d": null,
+      "drop_90d": null,
+      "evidence": [
+        {
+          "date": "2026-12-02",
+          "form": "8-K",
+          "items": "2.01,3.01,3.03,5.01,5.02,5.03,7.01,9.01",
+          "description": "Exchange listing compliance notice; Director or executive change",
+          "text_signals": [],
+          "score": 45,
+          "url": "https://www.sec.gov/Archives/edgar/data/874761/000114036126046489/ef20086798_8k.htm"
+        },
+        {
+          "date": "2026-09-16",
+          "form": "8-K",
+          "items": "5.02",
+          "description": "Director or executive change",
+          "text_signals": [],
+          "score": 10,
+          "url": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000153/aes-20260914.htm"
+        }
+      ]
+    },
+    {
       "ticker": "GM",
       "company": "General Motors",
       "cik": 1467858,
@@ -133,6 +164,28 @@
           "text_signals": [],
           "score": 10,
           "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526437768/d128847d8k.htm"
+        }
+      ]
+    },
+    {
+      "ticker": "TECH",
+      "company": "Bio-Techne",
+      "cik": 842023,
+      "risk_level": "Elevated review priority",
+      "risk_score": 45,
+      "summary": "Review disclosed termination of a material agreement; exchange listing compliance notice; director or executive change. This is not evidence of wrongdoing.",
+      "event_30d": null,
+      "drop_30d": null,
+      "drop_90d": null,
+      "evidence": [
+        {
+          "date": "2026-12-02",
+          "form": "8-K",
+          "items": "1.02,2.01,3.01,3.03,5.01,5.02,5.03,7.01,9.01",
+          "description": "Termination of a material agreement; Exchange listing compliance notice; Director or executive change",
+          "text_signals": [],
+          "score": 45,
+          "url": "https://www.sec.gov/Archives/edgar/data/842023/000114036126046493/ef20086889_8k.htm"
         }
       ]
     },
@@ -267,71 +320,6 @@
           ],
           "score": 27,
           "url": "https://www.sec.gov/Archives/edgar/data/1748790/000110465926096303/tm2622721d1_8k.htm"
-        }
-      ]
-    },
-    {
-      "ticker": "KMB",
-      "company": "Kimberly-Clark",
-      "cik": 55785,
-      "risk_level": "Routine review",
-      "risk_score": 25,
-      "summary": "Review disclosed restructuring or exit costs; director or executive change. This is not evidence of wrongdoing.",
-      "event_30d": null,
-      "drop_30d": null,
-      "drop_90d": null,
-      "evidence": [
-        {
-          "date": "2026-11-02",
-          "form": "8-K",
-          "items": "2.01,2.05,5.02,5.03,7.01,9.01",
-          "description": "Restructuring or exit costs; Director or executive change",
-          "text_signals": [
-            "Disagreement reference",
-            "Resignation reference"
-          ],
-          "score": 24,
-          "url": "https://www.sec.gov/Archives/edgar/data/55785/000110465926120990/tm2628636d1_8k.htm"
-        },
-        {
-          "date": "2026-10-01",
-          "form": "8-K",
-          "items": "5.02",
-          "description": "Director or executive change",
-          "text_signals": [],
-          "score": 10,
-          "url": "https://www.sec.gov/Archives/edgar/data/55785/000110465926112571/tm2626685d1_8k.htm"
-        }
-      ]
-    },
-    {
-      "ticker": "MKC",
-      "company": "McCormick & Company",
-      "cik": 63754,
-      "risk_level": "Routine review",
-      "risk_score": 25,
-      "summary": "Review disclosed change in certifying accountant. This is not evidence of wrongdoing.",
-      "event_30d": null,
-      "drop_30d": null,
-      "drop_90d": null,
-      "evidence": [
-        {
-          "date": "2026-09-28",
-          "form": "8-K",
-          "items": "4.01,9.01",
-          "description": "Change in certifying accountant",
-          "text_signals": [],
-          "score": 24,
-          "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000322/mkc-20260924.htm"
-        },
-        {
-          "date": "2026-08-28",
-          "form": "8-K",
-          "items": "5.02",
-          "description": "Director or executive change",
-          "text_signals": [],
-          "score": 10,
-          "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000305/mkc-20260825.htm"
         }
       ]
     }
