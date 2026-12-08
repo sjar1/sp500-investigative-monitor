@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:06:53.739328+00:00",
+  "updated_at": "2026-12-08T23:35:49.259415+00:00",
   "report_type": "SEC investigative screening v3",
   "status": "screening_only",
   "companies_scanned": 503,
@@ -288,7 +288,7 @@
       "company": "Textron",
       "cik": 217346,
       "risk_level": "Elevated review priority",
-      "risk_score": 30,
+      "risk_score": 31,
       "summary": "Review disclosed material impairment. This is not evidence of wrongdoing.",
       "event_30d": null,
       "drop_30d": null,
@@ -302,6 +302,15 @@
           "text_signals": [],
           "score": 30,
           "url": "https://www.sec.gov/Archives/edgar/data/217346/000110465926129345/tm2629751d1_8k.htm"
+        },
+        {
+          "date": "2026-12-08",
+          "form": "8-K",
+          "items": "5.02,9.01",
+          "description": "Director or executive change",
+          "text_signals": [],
+          "score": 10,
+          "url": "https://www.sec.gov/Archives/edgar/data/217346/000110465926135585/tm2631393d1_8k.htm"
         }
       ]
     },
