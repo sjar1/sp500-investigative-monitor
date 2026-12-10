@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T23:35:49.259415+00:00",
+  "updated_at": "2026-12-10T03:10:43.737368+00:00",
   "report_type": "SEC investigative screening v3",
   "status": "screening_only",
   "companies_scanned": 503,
@@ -163,7 +163,7 @@
       "company": "Nvidia",
       "cik": 1045810,
       "risk_level": "Elevated review priority",
-      "risk_score": 38,
+      "risk_score": 40,
       "summary": "Review disclosed late periodic filing notice. This is not evidence of wrongdoing.",
       "event_30d": null,
       "drop_30d": null,
@@ -180,6 +180,15 @@
           ],
           "score": 36,
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "date": "2026-12-09",
+          "form": "8-K",
+          "items": "5.02",
+          "description": "Director or executive change",
+          "text_signals": [],
+          "score": 10,
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
         },
         {
           "date": "2026-11-23",
