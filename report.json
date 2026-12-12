@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T05:55:35.009759+00:00",
+  "updated_at": "2026-12-12T05:54:55.324308+00:00",
   "report_type": "SEC investigative screening v3",
   "status": "screening_only",
   "companies_scanned": 503,
@@ -211,6 +211,40 @@
       ]
     },
     {
+      "ticker": "IP",
+      "company": "International Paper",
+      "cik": 51434,
+      "risk_level": "Elevated review priority",
+      "risk_score": 37,
+      "summary": "Review disclosed material impairment; director or executive change. This is not evidence of wrongdoing.",
+      "event_30d": null,
+      "drop_30d": null,
+      "drop_90d": null,
+      "evidence": [
+        {
+          "date": "2026-12-11",
+          "form": "8-K",
+          "items": "2.01,2.06,5.02,7.01,9.01",
+          "description": "Material impairment; Director or executive change",
+          "text_signals": [
+            "Disagreement reference",
+            "Resignation reference"
+          ],
+          "score": 36,
+          "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026078650/ip-20261207.htm"
+        },
+        {
+          "date": "2026-11-25",
+          "form": "8-K",
+          "items": "5.02,8.01,9.01",
+          "description": "Director or executive change",
+          "text_signals": [],
+          "score": 10,
+          "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026075971/ip-20261122.htm"
+        }
+      ]
+    },
+    {
       "ticker": "ALB",
       "company": "Albemarle Corporation",
       "cik": 915913,
@@ -353,30 +387,6 @@
           "text_signals": [],
           "score": 10,
           "url": "https://www.sec.gov/Archives/edgar/data/943819/000119312526468603/d44582d8k.htm"
-        }
-      ]
-    },
-    {
-      "ticker": "AMCR",
-      "company": "Amcor",
-      "cik": 1748790,
-      "risk_level": "Routine review",
-      "risk_score": 27,
-      "summary": "Review disclosed change in certifying accountant. This is not evidence of wrongdoing.",
-      "event_30d": null,
-      "drop_30d": null,
-      "drop_90d": null,
-      "evidence": [
-        {
-          "date": "2026-08-14",
-          "form": "8-K",
-          "items": "4.01,9.01",
-          "description": "Change in certifying accountant",
-          "text_signals": [
-            "Resignation reference"
-          ],
-          "score": 27,
-          "url": "https://www.sec.gov/Archives/edgar/data/1748790/000110465926096303/tm2622721d1_8k.htm"
         }
       ]
     }
