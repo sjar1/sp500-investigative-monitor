@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:56:36.413589+00:00",
+  "updated_at": "2026-12-18T17:43:45.911669+00:00",
   "report_type": "SEC investigative screening v3",
   "status": "screening_only",
   "companies_scanned": 503,
@@ -365,7 +365,7 @@
       "company": "Vylor",
       "cik": 2128626,
       "risk_level": "Elevated review priority",
-      "risk_score": 33,
+      "risk_score": 34,
       "summary": "Review disclosed late periodic filing notice. This is not evidence of wrongdoing.",
       "event_30d": null,
       "drop_30d": null,
@@ -390,6 +390,15 @@
           ],
           "score": 27,
           "url": "https://www.sec.gov/Archives/edgar/data/2128626/000119312526417083/d332956d8k.htm"
+        },
+        {
+          "date": "2026-12-18",
+          "form": "8-K",
+          "items": "5.02,9.01",
+          "description": "Director or executive change",
+          "text_signals": [],
+          "score": 10,
+          "url": "https://www.sec.gov/Archives/edgar/data/2128626/000119312526502096/d147395d8k.htm"
         }
       ]
     },
