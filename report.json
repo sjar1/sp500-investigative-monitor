@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:48:23.832380+00:00",
+  "updated_at": "2026-12-25T18:44:56.980992+00:00",
   "report_type": "SEC investigative screening v3",
   "status": "screening_only",
   "companies_scanned": 503,
@@ -102,46 +102,6 @@
           "text_signals": [],
           "score": 10,
           "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526437768/d128847d8k.htm"
-        }
-      ]
-    },
-    {
-      "ticker": "KHC",
-      "company": "Kraft Heinz",
-      "cik": 1637459,
-      "risk_level": "Elevated review priority",
-      "risk_score": 47,
-      "summary": "Review disclosed exchange listing compliance notice. This is not evidence of wrongdoing.",
-      "event_30d": null,
-      "drop_30d": null,
-      "drop_90d": null,
-      "evidence": [
-        {
-          "date": "2026-08-26",
-          "form": "8-K",
-          "items": "3.01,7.01,9.01",
-          "description": "Exchange listing compliance notice",
-          "text_signals": [],
-          "score": 45,
-          "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000057/khc-20260824.htm"
-        },
-        {
-          "date": "2026-11-04",
-          "form": "8-K",
-          "items": "5.02,7.01,9.01",
-          "description": "Director or executive change",
-          "text_signals": [],
-          "score": 10,
-          "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000079/khc-20261031.htm"
-        },
-        {
-          "date": "2026-10-06",
-          "form": "8-K",
-          "items": "5.02",
-          "description": "Director or executive change",
-          "text_signals": [],
-          "score": 10,
-          "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000067/khc-20261002.htm"
         }
       ]
     },
@@ -406,6 +366,37 @@
           "text_signals": [],
           "score": 10,
           "url": "https://www.sec.gov/Archives/edgar/data/55785/000110465926112571/tm2626685d1_8k.htm"
+        }
+      ]
+    },
+    {
+      "ticker": "MKC",
+      "company": "McCormick & Company",
+      "cik": 63754,
+      "risk_level": "Routine review",
+      "risk_score": 25,
+      "summary": "Review disclosed change in certifying accountant. This is not evidence of wrongdoing.",
+      "event_30d": null,
+      "drop_30d": null,
+      "drop_90d": null,
+      "evidence": [
+        {
+          "date": "2026-09-28",
+          "form": "8-K",
+          "items": "4.01,9.01",
+          "description": "Change in certifying accountant",
+          "text_signals": [],
+          "score": 24,
+          "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000322/mkc-20260924.htm"
+        },
+        {
+          "date": "2026-08-28",
+          "form": "8-K",
+          "items": "5.02",
+          "description": "Director or executive change",
+          "text_signals": [],
+          "score": 10,
+          "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000305/mkc-20260825.htm"
         }
       ]
     }
