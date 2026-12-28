@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:44:56.980992+00:00",
+  "updated_at": "2026-12-28T22:32:39.857343+00:00",
   "report_type": "SEC investigative screening v3",
   "status": "screening_only",
   "companies_scanned": 503,
@@ -390,13 +390,13 @@
           "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000322/mkc-20260924.htm"
         },
         {
-          "date": "2026-08-28",
+          "date": "2026-12-28",
           "form": "8-K",
           "items": "5.02",
           "description": "Director or executive change",
           "text_signals": [],
           "score": 10,
-          "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000305/mkc-20260825.htm"
+          "url": "https://www.sec.gov/Archives/edgar/data/63754/000199937126028632/mkcv_8k-122226.htm"
         }
       ]
     }
